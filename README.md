@@ -17,10 +17,18 @@ More information on RudderStack can be found [here](https://github.com/rudderlab
 
 1. Add [Moengage](https://app.moengage.com/) as a destination in the [Dashboard](https://app.rudderstack.com/) and define all the fields.
 
-2. Rudder-Moenagage is available through [CocoaPods](https://cocoapods.org). To install it, simply add the following line to your Podfile:
+2. Rudder-Moengage is available through [Swift Package Manager](https://www.swift.org/documentation/package-manager/). In Xcode, go to **File > Add Package Dependencies**, enter `https://github.com/rudderlabs/rudder-integration-moengage-ios` and add the `Rudder-Moengage` product. Or add it to your `Package.swift`:
+
+```swift
+.package(url: "https://github.com/rudderlabs/rudder-integration-moengage-ios", from: "2.5.0")
+```
+
+> **Note:** CocoaPods trunk is read-only, so Rudder-Moengage is no longer published to CocoaPods. The versions already published there keep working. New features, fixes and maintenance releases ship only through Swift Package Manager. Use SPM, or move to it, to get the latest updates.
+
+Existing CocoaPods users can keep using:
 
 ```ruby
-pod 'Rudder-Moengage', '~> 2.5.0'
+pod 'Rudder-Moengage'
 ```
 
 3. After adding the dependency followed by ```pod install```, you can add the imports to your ```AppDelegate.m``` file, as shown:

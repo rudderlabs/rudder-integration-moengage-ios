@@ -1,13 +1,11 @@
-require 'json'
-
-package = JSON.parse(File.read(File.join(__dir__, 'package.json')))
+# NOTE: CocoaPods trunk is read-only. This is the last CocoaPods config for this pod (last published: 2.5.0). New releases ship via Swift Package Manager only.
 
 moengage_sdk_version = '9.18.0'
 rudder_sdk_version = '~> 1.12'
 
 Pod::Spec.new do |s|
     s.name             = 'Rudder-Moengage'
-    s.version          = package['version']
+    s.version          = '2.5.0'
     s.summary          = 'Privacy and Security focused Segment-alternative. Firebase Native SDK integration support.'
 
     s.description      = <<-DESC
